@@ -1,0 +1,11 @@
+{
+  "name": "miniconda-dev",
+  "containerName": "docker-sagemaker-miniconda",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "postCreateCommand": "pip list && conda list "
+}
